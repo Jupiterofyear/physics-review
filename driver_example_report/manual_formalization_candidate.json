@@ -1,0 +1,642 @@
+{
+  "candidate_set_id": "CSET-DRIVER-FULL-CHAIN-MANUAL-003",
+  "document_id": "DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2",
+  "source_index_version": "SRC-07b6c1761ba668047889c9d2bd7e1433a0077c28f00e38821065ad580e3f7451",
+  "ir_version": "logic-ir-v1",
+  "prompt_version": "manual-audit-v1",
+  "provider": "human-authored-review-seed",
+  "model": "manual",
+  "logic_blocks": [
+    {
+      "logic_block_id": "LB-DRIVER-EMITTANCE-001",
+      "kind": "linear",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016"
+      ],
+      "condition_ids": [
+        "COND-KP-POSITIVE-001",
+        "COND-GAMMA-POSITIVE-001",
+        "COND-MATCHED-BEAM-MODEL-001"
+      ],
+      "formal_proposition_ids": ["PROP-DRIVER-EMITTANCE-001"]
+    },
+    {
+      "logic_block_id": "LB-MATCHED-BEAM-001",
+      "kind": "linear",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011"
+      ],
+      "condition_ids": [
+        "COND-KP-POSITIVE-002",
+        "COND-GAMMA-POSITIVE-002",
+        "COND-EMITTANCE-NONNEGATIVE-001",
+        "COND-ION-COLUMN-MODEL-001"
+      ],
+      "formal_proposition_ids": ["PROP-MATCHED-BEAM-001"]
+    },
+    {
+      "logic_block_id": "LB-WITNESS-SUBSTITUTION-001",
+      "kind": "linear",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021"
+      ],
+      "condition_ids": [
+        "COND-NO-EMITTANCE-GROWTH-001",
+        "COND-ENERGY-RECURRENCE-001",
+        "COND-WAVENUMBER-RECURRENCE-001"
+      ],
+      "formal_proposition_ids": ["PROP-WITNESS-SUBSTITUTION-001"]
+    },
+    {
+      "logic_block_id": "LB-HIGH-ENERGY-SCALING-001",
+      "kind": "approximation",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"
+      ],
+      "condition_ids": [
+        "COND-HIGH-ENERGY-LIMIT-001",
+        "COND-A-POSITIVE-001",
+        "COND-TR-POSITIVE-001"
+      ],
+      "formal_proposition_ids": ["PROP-HIGH-ENERGY-SCALING-001"]
+    },
+    {
+      "logic_block_id": "LB-WITNESS-SIZE-001",
+      "kind": "linear",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048"
+      ],
+      "condition_ids": [
+        "COND-GAMMA-I-POSITIVE-001",
+        "COND-A-POSITIVE-002",
+        "COND-WITNESS-MATCHED-AT-INJECTION-001"
+      ],
+      "formal_proposition_ids": ["PROP-WITNESS-SIZE-001"]
+    },
+    {
+      "logic_block_id": "LB-EXIT-MATCHING-001",
+      "kind": "linear",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0091",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0101"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060"
+      ],
+      "condition_ids": [
+        "COND-NO-EMITTANCE-GROWTH-002",
+        "COND-A-POSITIVE-003",
+        "COND-TWISS-REMATCH-REQUIRED-001"
+      ],
+      "formal_proposition_ids": ["PROP-EXIT-MATCHING-001"]
+    },
+    {
+      "logic_block_id": "LB-CHARGE-SCALING-001",
+      "kind": "linear",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0111",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0123"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070"
+      ],
+      "condition_ids": [
+        "COND-CHARGE-SCALING-MODEL-001",
+        "COND-LONGITUDINAL-SIMILARITY-001",
+        "COND-A-POSITIVE-004"
+      ],
+      "formal_proposition_ids": ["PROP-CHARGE-SCALING-001"]
+    }
+  ],
+  "symbol_interpretations": [
+    {
+      "symbol_id": "SYM-SD-001",
+      "surface_name": "S_D",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027"
+      ],
+      "meaning": "所有 driver 的目标无量纲横向参数",
+      "formal_name": "S_D",
+      "sort": "Real",
+      "domain": "real",
+      "quantifier": "fixed",
+      "dimension_ir": {},
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001"
+    },
+    {
+      "symbol_id": "SYM-KP-001",
+      "surface_name": "k_{p,N+1}",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"
+      ],
+      "meaning": "第 N+1 级等离子体波数",
+      "formal_name": "k_p_next",
+      "sort": "Real",
+      "domain": "real",
+      "unit": "1/m",
+      "quantifier": "fixed",
+      "dimension_ir": {"length": -1},
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001"
+    },
+    {
+      "symbol_id": "SYM-EPS-001",
+      "surface_name": "epsilon_{n,D,N+1}",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031"
+      ],
+      "meaning": "第 N+1 代 driver 的归一化发射度",
+      "formal_name": "epsilon_n_next",
+      "sort": "Real",
+      "domain": "real",
+      "unit": "m",
+      "quantifier": "fixed",
+      "dimension_ir": {"length": 1},
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001"
+    },
+    {
+      "symbol_id": "SYM-GAMMA-001",
+      "surface_name": "gamma_{D,N+1}",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"
+      ],
+      "meaning": "第 N+1 代 driver 的相对能量因子",
+      "formal_name": "gamma_next",
+      "sort": "Real",
+      "domain": "real",
+      "quantifier": "fixed",
+      "dimension_ir": {},
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001"
+    }
+  ],
+  "math_expressions": [],
+  "conditions": [
+    {
+      "condition_id": "COND-KP-POSITIVE-001",
+      "kind": "domain",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"
+      ],
+      "statement": "k_{p,N+1} > 0，因此可以除以 k_{p,N+1}",
+      "formal_expression": "k_p_next > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001",
+      "required_by_ids": ["PROP-DRIVER-EMITTANCE-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-GAMMA-POSITIVE-001",
+      "kind": "domain",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"
+      ],
+      "statement": "gamma_{D,N+1} > 0，因此 sqrt(gamma_{D,N+1}) 是实数且非零",
+      "formal_expression": "gamma_next > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001",
+      "required_by_ids": ["PROP-DRIVER-EMITTANCE-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-MATCHED-BEAM-MODEL-001",
+      "kind": "model",
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017"
+      ],
+      "statement": "离子柱匹配关系适用于第 N+1 代 driver",
+      "formal_expression": "matched_ion_column_model_applies_to_next_driver",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-DRIVER-EMITTANCE-001",
+      "required_by_ids": ["PROP-DRIVER-EMITTANCE-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-KP-POSITIVE-002",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018"],
+      "statement": "k_p > 0",
+      "formal_expression": "k_p > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-MATCHED-BEAM-001",
+      "required_by_ids": ["PROP-MATCHED-BEAM-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-GAMMA-POSITIVE-002",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018"],
+      "statement": "gamma > 0，使 sqrt(gamma) 为实数且非零",
+      "formal_expression": "gamma > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-MATCHED-BEAM-001",
+      "required_by_ids": ["PROP-MATCHED-BEAM-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-EMITTANCE-NONNEGATIVE-001",
+      "kind": "physical",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018"],
+      "statement": "归一化发射度 epsilon_n >= 0",
+      "formal_expression": "epsilon_n >= 0",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-MATCHED-BEAM-001",
+      "required_by_ids": ["PROP-MATCHED-BEAM-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-ION-COLUMN-MODEL-001",
+      "kind": "model",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017"],
+      "statement": "离子柱匹配束斑关系适用于所讨论的束团",
+      "formal_expression": "ion_column_matched_beam_model",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-MATCHED-BEAM-001",
+      "required_by_ids": ["PROP-MATCHED-BEAM-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-NO-EMITTANCE-GROWTH-001",
+      "kind": "approximation",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032"],
+      "statement": "忽略辐射和非线性导致的归一化发射度增长",
+      "formal_expression": "epsilon_n_W_N = epsilon_n_D_next",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-WITNESS-SUBSTITUTION-001",
+      "required_by_ids": ["PROP-WITNESS-SUBSTITUTION-001"],
+      "origin": "explicit-text",
+      "ambiguities": ["原文没有给出发射度增长的误差上界"]
+    },
+    {
+      "condition_id": "COND-ENERGY-RECURRENCE-001",
+      "kind": "model",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015"],
+      "statement": "使用 gamma_D,N+1 = gamma_i + TR^N Delta gamma_W,0，暂忽略 chicane 平均能损",
+      "formal_expression": "gamma_D_next = gamma_i + TR^N * delta_gamma_W_0",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-WITNESS-SUBSTITUTION-001",
+      "required_by_ids": ["PROP-WITNESS-SUBSTITUTION-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-WAVENUMBER-RECURRENCE-001",
+      "kind": "model",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011"],
+      "statement": "使用 k_p,N = k_p,0 a^N，因此 k_p,N+1 = k_p,0 a^(N+1)",
+      "formal_expression": "k_p_N = k_p_0 * a^N",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-WITNESS-SUBSTITUTION-001",
+      "required_by_ids": ["PROP-WITNESS-SUBSTITUTION-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-HIGH-ENERGY-LIMIT-001",
+      "kind": "approximation",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044"],
+      "statement": "TR^N Delta gamma_W,0 远大于 gamma_i",
+      "formal_expression": "TR^N * delta_gamma_W_0 >> gamma_i",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-HIGH-ENERGY-SCALING-001",
+      "required_by_ids": ["PROP-HIGH-ENERGY-SCALING-001"],
+      "origin": "explicit-text",
+      "ambiguities": ["符号 >> 没有给出定量阈值，因此只能审核渐近缩放，不能给出有限 N 的误差"]
+    },
+    {
+      "condition_id": "COND-A-POSITIVE-001",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009"],
+      "statement": "a = TR/eta > 0",
+      "formal_expression": "a > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-HIGH-ENERGY-SCALING-001",
+      "required_by_ids": ["PROP-HIGH-ENERGY-SCALING-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-TR-POSITIVE-001",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044"],
+      "statement": "TR > 0，因而 sqrt(TR) 与 TR^(1/4) 为实数",
+      "formal_expression": "TR > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-HIGH-ENERGY-SCALING-001",
+      "required_by_ids": ["PROP-HIGH-ENERGY-SCALING-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-GAMMA-I-POSITIVE-001",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057"],
+      "statement": "gamma_i > 0",
+      "formal_expression": "gamma_i > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-WITNESS-SIZE-001",
+      "required_by_ids": ["PROP-WITNESS-SIZE-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-A-POSITIVE-002",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061"],
+      "statement": "a > 0",
+      "formal_expression": "a > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-WITNESS-SIZE-001",
+      "required_by_ids": ["PROP-WITNESS-SIZE-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-WITNESS-MATCHED-AT-INJECTION-001",
+      "kind": "model",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057"],
+      "statement": "witness 在注入能量 gamma_i 下满足离子柱匹配关系",
+      "formal_expression": "witness_matched_at_injection",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-WITNESS-SIZE-001",
+      "required_by_ids": ["PROP-WITNESS-SIZE-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-NO-EMITTANCE-GROWTH-002",
+      "kind": "approximation",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0091"],
+      "statement": "witness 从注入到出口的归一化发射度保持不变",
+      "formal_expression": "epsilon_n_exit = epsilon_n_injection",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-EXIT-MATCHING-001",
+      "required_by_ids": ["PROP-EXIT-MATCHING-001"],
+      "origin": "explicit-text",
+      "ambiguities": ["原文没有给出发射度增长的误差上界"]
+    },
+    {
+      "condition_id": "COND-A-POSITIVE-003",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0099"],
+      "statement": "a > 0",
+      "formal_expression": "a > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-EXIT-MATCHING-001",
+      "required_by_ids": ["PROP-EXIT-MATCHING-001"],
+      "origin": "implicit-required"
+    },
+    {
+      "condition_id": "COND-TWISS-REMATCH-REQUIRED-001",
+      "kind": "physical",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0103"],
+      "statement": "进入下一极前需要重新匹配 Twiss 参数，不能只改变束斑半径",
+      "formal_expression": "twiss_rematching_required",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-EXIT-MATCHING-001",
+      "required_by_ids": ["PROP-EXIT-MATCHING-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-CHARGE-SCALING-MODEL-001",
+      "kind": "model",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0115"],
+      "statement": "采用 Q 与 nu S_r^2 S_z / k_p 成正比的电荷缩放模型，比例常数在 driver 与 witness 间相同",
+      "formal_expression": "Q proportional_to nu * S_r^2 * S_z / k_p",
+      "formal_language": "physics-text-v1",
+      "scope_logic_block_id": "LB-CHARGE-SCALING-001",
+      "required_by_ids": ["PROP-CHARGE-SCALING-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-LONGITUDINAL-SIMILARITY-001",
+      "kind": "model",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0127"],
+      "statement": "S_z,W = S_z,D",
+      "formal_expression": "S_z_W = S_z_D",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-CHARGE-SCALING-001",
+      "required_by_ids": ["PROP-CHARGE-SCALING-001"],
+      "origin": "explicit-text"
+    },
+    {
+      "condition_id": "COND-A-POSITIVE-004",
+      "kind": "domain",
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0119"],
+      "statement": "a > 0",
+      "formal_expression": "a > 0",
+      "formal_language": "logic-ir-v1",
+      "scope_logic_block_id": "LB-CHARGE-SCALING-001",
+      "required_by_ids": ["PROP-CHARGE-SCALING-001"],
+      "origin": "implicit-required"
+    }
+  ],
+  "formal_propositions": [
+    {
+      "proposition_id": "PROP-DRIVER-EMITTANCE-001",
+      "logic_block_id": "LB-DRIVER-EMITTANCE-001",
+      "assumption_refs": [
+        "COND-KP-POSITIVE-001",
+        "COND-GAMMA-POSITIVE-001",
+        "COND-MATCHED-BEAM-MODEL-001"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016"
+      ],
+      "relation_kind": "algebraic-rearrangement",
+      "formal_ir": {
+        "operator": "implication",
+        "left": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015",
+        "right": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016"
+      },
+      "source_object_ids": [
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029",
+        "BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031"
+      ]
+    },
+    {
+      "proposition_id": "PROP-MATCHED-BEAM-001",
+      "logic_block_id": "LB-MATCHED-BEAM-001",
+      "assumption_refs": [
+        "COND-KP-POSITIVE-002",
+        "COND-GAMMA-POSITIVE-002",
+        "COND-EMITTANCE-NONNEGATIVE-001",
+        "COND-ION-COLUMN-MODEL-001"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011"
+      ],
+      "relation_kind": "substitution-and-squaring",
+      "formal_ir": {"operator": "implication", "left": "MATCHED-BEAM-AND-SR-DEFINITION", "right": "SR-SQUARED"},
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023"]
+    },
+    {
+      "proposition_id": "PROP-WITNESS-SUBSTITUTION-001",
+      "logic_block_id": "LB-WITNESS-SUBSTITUTION-001",
+      "assumption_refs": [
+        "COND-NO-EMITTANCE-GROWTH-001",
+        "COND-ENERGY-RECURRENCE-001",
+        "COND-WAVENUMBER-RECURRENCE-001"
+      ],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019"
+      ],
+      "conclusion_formula_ids": ["EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021"],
+      "relation_kind": "model-substitution",
+      "formal_ir": {"operator": "implication", "left": "RECURRENCES-AND-EMITTANCE-CONSERVATION", "right": "WITNESS-EMITTANCE"},
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035"]
+    },
+    {
+      "proposition_id": "PROP-HIGH-ENERGY-SCALING-001",
+      "logic_block_id": "LB-HIGH-ENERGY-SCALING-001",
+      "assumption_refs": ["COND-HIGH-ENERGY-LIMIT-001", "COND-A-POSITIVE-001", "COND-TR-POSITIVE-001"],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"
+      ],
+      "relation_kind": "asymptotic-scaling",
+      "formal_ir": {"operator": "implication", "left": "HIGH-ENERGY-LIMIT", "right": "EMITTANCE-SCALING"},
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044"]
+    },
+    {
+      "proposition_id": "PROP-WITNESS-SIZE-001",
+      "logic_block_id": "LB-WITNESS-SIZE-001",
+      "assumption_refs": ["COND-GAMMA-I-POSITIVE-001", "COND-A-POSITIVE-002", "COND-WITNESS-MATCHED-AT-INJECTION-001"],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048"
+      ],
+      "relation_kind": "matched-size-scaling",
+      "formal_ir": {"operator": "implication", "left": "WITNESS-MATCHING-PREMISES", "right": "WITNESS-SIZE-SCALING"},
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063"]
+    },
+    {
+      "proposition_id": "PROP-EXIT-MATCHING-001",
+      "logic_block_id": "LB-EXIT-MATCHING-001",
+      "assumption_refs": ["COND-NO-EMITTANCE-GROWTH-002", "COND-A-POSITIVE-003", "COND-TWISS-REMATCH-REQUIRED-001"],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060"
+      ],
+      "relation_kind": "exit-to-next-stage-rematching",
+      "formal_ir": {"operator": "implication", "left": "EXIT-MATCHING-PREMISES", "right": "NEXT-STAGE-SIZE"},
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0093"]
+    },
+    {
+      "proposition_id": "PROP-CHARGE-SCALING-001",
+      "logic_block_id": "LB-CHARGE-SCALING-001",
+      "assumption_refs": ["COND-CHARGE-SCALING-MODEL-001", "COND-LONGITUDINAL-SIMILARITY-001", "COND-A-POSITIVE-004"],
+      "premise_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069"
+      ],
+      "conclusion_formula_ids": [
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068",
+        "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070"
+      ],
+      "relation_kind": "charge-ratio-scaling",
+      "formal_ir": {"operator": "implication", "left": "CHARGE-SCALING-PREMISES", "right": "DENSITY-RATIO"},
+      "source_object_ids": ["BLOCK-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0125"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: physics-review
+Version: 0.1.0
+Summary: Auditable review support for physics derivation documents
+Requires-Python: >=3.12
+Requires-Dist: pydantic<3,>=2.8
+Requires-Dist: sympy<2,>=1.13
+Requires-Dist: jinja2<4,>=3.1
+Provides-Extra: units
+Requires-Dist: pint<1,>=0.24; extra == "units"
+Provides-Extra: ai-openai
+Requires-Dist: openai<2,>=1; extra == "ai-openai"
+Provides-Extra: web
+Requires-Dist: fastapi<1,>=0.115; extra == "web"
+Requires-Dist: uvicorn[standard]<1,>=0.30; extra == "web"
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8; extra == "dev"

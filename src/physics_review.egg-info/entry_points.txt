@@ -1,0 +1,2 @@
+[console_scripts]
+physics-review = physics_review.delivery.cli:main

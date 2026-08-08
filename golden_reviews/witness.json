@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "70680db8b2f03f309483e2e10603a3552f53737edabeace44d25a3bc54f8e586",
+  "coverage": ["proved", "disproved", "incomplete"],
+  "human_declarations": {
+    "symbols": ["N", "epsilon_n", "W", "gamma"],
+    "domains": ["N is a positive integer", "energy is nonnegative"],
+    "units": ["energy", "emittance", "length"],
+    "conditions": ["witness injection model is fixed", "the limit is taken over positive N"],
+    "dependency_graph": "human-confirmed witness-to-driver interface",
+    "major_conclusions": ["a constant injected energy does not by itself prove the emittance scaling"]
+  },
+  "decisions": [
+    {"id": "witness-proved", "status": "proved", "human_confirmed": true},
+    {"id": "witness-disproved", "status": "disproved", "human_confirmed": true},
+    {"id": "witness-incomplete", "status": "incomplete", "human_confirmed": true}
+  ]
+}

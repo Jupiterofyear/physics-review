@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physics-review"
+version = "0.1.0"
+description = "Auditable review support for physics derivation documents"
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.8,<3",
+  "sympy>=1.13,<2",
+  "jinja2>=3.1,<4",
+]
+
+[project.optional-dependencies]
+units = [
+  "pint>=0.24,<1",
+]
+ai-openai = [
+  "openai>=1,<2",
+]
+web = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "python-multipart>=0.0.9,<1",
+]
+dev = [
+  "pytest>=8,<9",
+  "ruff>=0.6,<1",
+  "mypy>=1.11,<2",
+]
+
+[project.scripts]
+physics-review = "physics_review.delivery.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+physics_review = ["static/*.js", "static/mathjax/fonts/woff-v2/*.woff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+  "real_lean: compiles generated source with the configured Lake toolchain",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = ["lean_review/.lake"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E402", "E501"]
+
+[tool.mypy]
+python_version = "3.12"
+packages = ["physics_review"]
+ignore_missing_imports = true

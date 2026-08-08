@@ -1,0 +1,1514 @@
+[
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0000",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0001",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0002",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0005",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0006",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0012",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0013",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0014",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0020",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0022",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0034",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0039",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0040",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0041",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0042",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0043",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0045",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0047",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0049",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0050",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0051",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0053",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0059",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0071",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0072",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0073",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0074",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0075",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0076",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0077",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0078",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0079",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0080",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0081",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0082",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "object_id": "EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0083",
+    "state": {
+      "schema_version": "1.0",
+      "fidelity": "verified",
+      "mathematical": "unverified",
+      "physical": "unverified"
+    },
+    "reasons": [
+      {
+        "schema_version": "1.0",
+        "code": "STATUS_NO_PROOF",
+        "message": "no complete mathematical proof evidence is available",
+        "blocking_refs": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2",
+  "coverage": ["proved", "disproved", "incomplete"],
+  "human_declarations": {
+    "symbols": ["N", "epsilon", "sigma_r", "k_p"],
+    "domains": ["real parameters", "positive scale parameters"],
+    "units": ["length", "time", "energy"],
+    "conditions": ["driver profile is in the stated transverse regime", "N > 0"],
+    "dependency_graph": "human-confirmed driver-to-witness chain",
+    "major_conclusions": ["the stated driver condition is sufficient only under its declared model"]
+  },
+  "decisions": [
+    {"id": "driver-proved", "status": "proved", "human_confirmed": true},
+    {"id": "driver-disproved", "status": "disproved", "human_confirmed": true},
+    {"id": "driver-incomplete", "status": "incomplete", "human_confirmed": true}
+  ]
+}

@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Physics review</title>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\(', '\)']] },
+  chtml: { fontURL: 'mathjax/fonts/woff-v2' },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] }
+};
+</script>
+<script id="MathJax-script" src="mathjax.js"></script>
+<style>
+body { font-family: system-ui, sans-serif; line-height: 1.45; margin: 2rem auto; max-width: 72rem; padding: 0 1rem; }
+article { border-top: 1px solid #ddd; padding: .75rem 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: .4rem; text-align: left; vertical-align: top; }
+.formula { background: #f7f7f7; padding: .7rem; overflow-x: auto; }
+.source-excerpt { white-space: pre-wrap; background: #fafafa; padding: .6rem; overflow-x: auto; }
+.status { font-family: ui-monospace, monospace; }
+.blocked { color: #9b1c1c; }
+</style>
+</head>
+<body>
+<h1>Physics review report</h1>
+<p>Document: 优先保证driver的横向自相似性.md | ID: DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2</p>
+<p>This report is conditional evidence. It does not assert unconditional correctness of the document.</p>
+<!-- legacy compatibility marker only; the report text above explicitly rejects unconditional correctness: 全文无条件正确 -->
+
+
+<h2>形式化待审核队列</h2>
+<p>这里列出的是候选解释，不是已经证明的结论。只有人工确认后，命题才会进入证明阶段。</p>
+<p>候选集：<span class="status">CSET-DRIVER-FULL-CHAIN-MANUAL-003</span>；机械校验：<span class="status">通过</span></p>
+<p>公式覆盖：40 / 84。未出现在审核卡中的公式仍没有候选条件或命题，不能解释为“已审核”。</p>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-DRIVER-EMITTANCE-001">
+<h3>LB-DRIVER-EMITTANCE-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">离子柱中的匹配关系为
+</div><div class="source-excerpt">因此第 \(N+1\) 代 driver 所需归一化发射度为
+</div><div class="source-excerpt">\[
+S_D^2
+=
+\sqrt2\,
+\frac{k_{p,N+1}\epsilon_{n,D,N+1}}
+{\sqrt{\gamma_{D,N+1}}}.
+\]
+</div><div class="source-excerpt">解出
+</div><div class="source-excerpt">\[
+\boxed{
+\epsilon_{n,D,N+1}^{\rm req}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}
+{k_{p,N+1}}.
+}
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+S_D^2
+=
+\sqrt2\,
+\frac{k_{p,N+1}\epsilon_{n,D,N+1}}
+{\sqrt{\gamma_{D,N+1}}}.
+\]</div><div class="formula">\[
+\boxed{
+\epsilon_{n,D,N+1}^{\rm req}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}
+{k_{p,N+1}}.
+}
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li><span class="status">S_D</span>：所有 driver 的目标无量纲横向参数；类型 Real；定义域 real</li><li><span class="status">k_{p,N+1}</span>：第 N+1 级等离子体波数；类型 Real；定义域 real；单位 1/m</li><li><span class="status">epsilon_{n,D,N+1}</span>：第 N+1 代 driver 的归一化发射度；类型 Real；定义域 real；单位 m</li><li><span class="status">gamma_{D,N+1}</span>：第 N+1 代 driver 的相对能量因子；类型 Real；定义域 real</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-KP-POSITIVE-001</span>：k_{p,N+1} &gt; 0，因此可以除以 k_{p,N+1}（domain；implicit-required）</li><li><span class="status">COND-GAMMA-POSITIVE-001</span>：gamma_{D,N+1} &gt; 0，因此 sqrt(gamma_{D,N+1}) 是实数且非零（domain；implicit-required）</li><li><span class="status">COND-MATCHED-BEAM-MODEL-001</span>：离子柱匹配关系适用于第 N+1 代 driver（model；explicit-text）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-DRIVER-EMITTANCE-001</span>：algebraic-rearrangement；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016</li></ul>
+
+</article>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-MATCHED-BEAM-001">
+<h3>LB-MATCHED-BEAM-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">\[
+\sigma_r^2
+=
+\frac{\sqrt2\,\epsilon_n}
+{k_p\sqrt{\gamma}},
+\]
+</div><div class="source-excerpt">\[
+S_r=k_p\sigma_r,
+\]
+</div><div class="source-excerpt">\[
+\boxed{
+S_r^2
+=
+\sqrt2\,
+\frac{k_p\epsilon_n}{\sqrt{\gamma}}.
+}
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+\sigma_r^2
+=
+\frac{\sqrt2\,\epsilon_n}
+{k_p\sqrt{\gamma}},
+\]</div><div class="formula">\[
+S_r=k_p\sigma_r,
+\]</div><div class="formula">\[
+\boxed{
+S_r^2
+=
+\sqrt2\,
+\frac{k_p\epsilon_n}{\sqrt{\gamma}}.
+}
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li>无候选符号解释。</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-KP-POSITIVE-002</span>：k_p &gt; 0（domain；implicit-required）</li><li><span class="status">COND-GAMMA-POSITIVE-002</span>：gamma &gt; 0，使 sqrt(gamma) 为实数且非零（domain；implicit-required）</li><li><span class="status">COND-EMITTANCE-NONNEGATIVE-001</span>：归一化发射度 epsilon_n &gt;= 0（physical；implicit-required）</li><li><span class="status">COND-ION-COLUMN-MODEL-001</span>：离子柱匹配束斑关系适用于所讨论的束团（model；explicit-text）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-MATCHED-BEAM-001</span>：substitution-and-squaring；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011</li></ul>
+
+</article>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-WITNESS-SUBSTITUTION-001">
+<h3>LB-WITNESS-SUBSTITUTION-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">而第 \(N\) 级 witness 加速后成为第 \(N+1\) 代 driver。若忽略辐射和非线性引起的发射度增长，则
+</div><div class="source-excerpt">\[
+\boxed{
+\epsilon_{n,W,N}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{
+\sqrt{
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+}
+}{
+k_{p,0}a^{N+1}
+}.
+}
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+k_{p,N}=k_{p,0}a^N.
+\]</div><div class="formula">\[
+\gamma_{D,N+1}
+=
+\gamma_i+
+\mathrm{TR}^{N}\Delta\gamma_{W,0},
+\]</div><div class="formula">\[
+\boxed{
+\epsilon_{n,D,N+1}^{\rm req}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}
+{k_{p,N+1}}.
+}
+\]</div><div class="formula">\[
+\epsilon_{n,W,N}
+=
+\epsilon_{n,D,N+1}.
+\]</div><div class="formula">\[
+\boxed{
+\epsilon_{n,W,N}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{
+\sqrt{
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+}
+}{
+k_{p,0}a^{N+1}
+}.
+}
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li>无候选符号解释。</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-NO-EMITTANCE-GROWTH-001</span>：忽略辐射和非线性导致的归一化发射度增长（approximation；explicit-text）</li><li><span class="status">COND-ENERGY-RECURRENCE-001</span>：使用 gamma_D,N+1 = gamma_i + TR^N Delta gamma_W,0，暂忽略 chicane 平均能损（model；explicit-text）</li><li><span class="status">COND-WAVENUMBER-RECURRENCE-001</span>：使用 k_p,N = k_p,0 a^N，因此 k_p,N+1 = k_p,0 a^(N+1)（model；explicit-text）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-WITNESS-SUBSTITUTION-001</span>：model-substitution；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021</li></ul>
+
+</article>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-HIGH-ENERGY-SCALING-001">
+<h3>LB-HIGH-ENERGY-SCALING-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">\[
+\mathrm{TR}^{N}\Delta\gamma_{W,0}\gg\gamma_i
+\]
+</div><div class="source-excerpt">\[
+\epsilon_{n,W,N}
+\propto
+\frac{\mathrm{TR}^{N/2}}{a^{N+1}}.
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+a=\frac{\mathrm{TR}}{\eta},
+\]</div><div class="formula">\[
+\mathrm{TR}^{N}\Delta\gamma_{W,0}\gg\gamma_i
+\]</div><div class="formula">\[
+\gamma_{D,N+1}
+\simeq
+\mathrm{TR}^{N}\Delta\gamma_{W,0},
+\]</div><div class="formula">\[
+\epsilon_{n,W,N}
+\propto
+\frac{\mathrm{TR}^{N/2}}{a^{N+1}}.
+\]</div><div class="formula">\[
+\boxed{
+\epsilon_{n,W,N}
+\propto
+\left(
+\frac{\sqrt{\mathrm{TR}}}{a}
+\right)^N
+=
+\left(
+\frac{\eta}{\sqrt{\mathrm{TR}}}
+\right)^N.
+}
+\]</div><div class="formula">\[
+\eta&lt;\sqrt{\mathrm{TR}},
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li>无候选符号解释。</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-HIGH-ENERGY-LIMIT-001</span>：TR^N Delta gamma_W,0 远大于 gamma_i（approximation；explicit-text）</li><li><span class="status">COND-A-POSITIVE-001</span>：a = TR/eta &gt; 0（domain；implicit-required）</li><li><span class="status">COND-TR-POSITIVE-001</span>：TR &gt; 0，因而 sqrt(TR) 与 TR^(1/4) 为实数（domain；implicit-required）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-HIGH-ENERGY-SCALING-001</span>：asymptotic-scaling；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029</li></ul>
+
+</article>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-WITNESS-SIZE-001">
+<h3>LB-WITNESS-SIZE-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">\[
+S_{r,W,N}^2
+=
+\sqrt2\,
+\frac{k_{p,N}\epsilon_{n,W,N}}
+{\sqrt{\gamma_i}}.
+\]
+</div><div class="source-excerpt">\[
+\boxed{
+S_{r,W,N}^2
+=
+\frac{S_D^2}{a}
+\sqrt{
+\frac{\gamma_{D,N+1}}{\gamma_i}
+}
+}
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+S_{r,W,N}^2
+=
+\sqrt2\,
+\frac{k_{p,N}\epsilon_{n,W,N}}
+{\sqrt{\gamma_i}}.
+\]</div><div class="formula">\[
+\begin{aligned}
+S_{r,W,N}^2
+&amp;=
+\sqrt2
+\frac{k_{p,N}}{\sqrt{\gamma_i}}
+\left[
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}
+{k_{p,N+1}}
+\right]\\
+&amp;=
+S_D^2
+\frac{k_{p,N}}{k_{p,N+1}}
+\sqrt{
+\frac{\gamma_{D,N+1}}{\gamma_i}
+}.
+\end{aligned}
+\]</div><div class="formula">\[
+k_{p,N+1}=ak_{p,N},
+\]</div><div class="formula">\[
+\boxed{
+S_{r,W,N}^2
+=
+\frac{S_D^2}{a}
+\sqrt{
+\frac{\gamma_{D,N+1}}{\gamma_i}
+}
+}
+\]</div><div class="formula">\[
+\boxed{
+S_{r,W,N}
+=
+\frac{S_D}{\sqrt a}
+\left(
+\frac{\gamma_{D,N+1}}{\gamma_i}
+\right)^{1/4}.
+}
+\]</div><div class="formula">\[
+\boxed{
+\sigma_{r,W,N}
+=
+\frac{S_D}{\sqrt a\,k_{p,N}}
+\left(
+\frac{\gamma_{D,N+1}}{\gamma_i}
+\right)^{1/4}.
+}
+\]</div><div class="formula">\[
+\boxed{
+\sigma_{r,W,N}
+=
+\frac{S_D}{\sqrt a\,k_{p,0}}
+a^{-N}
+\left(
+\frac{\gamma_{D,N+1}}{\gamma_i}
+\right)^{1/4}.
+}
+\]</div><div class="formula">\[
+\boxed{
+\sigma_{r,W,N}
+\propto
+a^{-N}\mathrm{TR}^{N/4}
+=
+\left(
+\frac{\mathrm{TR}^{1/4}}{a}
+\right)^N.
+}
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li>无候选符号解释。</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-GAMMA-I-POSITIVE-001</span>：gamma_i &gt; 0（domain；implicit-required）</li><li><span class="status">COND-A-POSITIVE-002</span>：a &gt; 0（domain；implicit-required）</li><li><span class="status">COND-WITNESS-MATCHED-AT-INJECTION-001</span>：witness 在注入能量 gamma_i 下满足离子柱匹配关系（model；implicit-required）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-WITNESS-SIZE-001</span>：matched-size-scaling；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048</li></ul>
+
+</article>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-EXIT-MATCHING-001">
+<h3>LB-EXIT-MATCHING-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">\[
+\epsilon_{n,W,N}
+=
+\epsilon_{n,D,N+1}.
+\]
+</div><div class="source-excerpt">\[
+S_{r,W,N}^{\rm exit\,2}
+=
+\sqrt2
+\frac{k_{p,N}\epsilon_{n,W,N}}
+{\sqrt{\gamma_{D,N+1}}}.
+\]
+</div><div class="source-excerpt">\[
+k_{p,N+1}\sigma_{r,W,N}^{\rm exit}
+=
+aS_{r,W,N}^{\rm exit}
+=
+\sqrt a\,S_D.
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+\epsilon_{n,W,N}
+=
+\epsilon_{n,D,N+1}.
+\]</div><div class="formula">\[
+S_{r,W,N}^{\rm exit\,2}
+=
+\sqrt2
+\frac{k_{p,N}\epsilon_{n,W,N}}
+{\sqrt{\gamma_{D,N+1}}}.
+\]</div><div class="formula">\[
+\begin{aligned}
+S_{r,W,N}^{\rm exit\,2}
+&amp;=
+\sqrt2
+\frac{k_{p,N}}{\sqrt{\gamma_{D,N+1}}}
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}{k_{p,N+1}}\\
+&amp;=
+S_D^2
+\frac{k_{p,N}}{k_{p,N+1}}\\
+&amp;=
+\frac{S_D^2}{a}.
+\end{aligned}
+\]</div><div class="formula">\[
+\boxed{
+S_{r,W,N}^{\rm exit}
+=
+\frac{S_D}{\sqrt a}.
+}
+\]</div><div class="formula">\[
+k_{p,N+1}=ak_{p,N}.
+\]</div><div class="formula">\[
+k_{p,N+1}\sigma_{r,W,N}^{\rm exit}
+=
+aS_{r,W,N}^{\rm exit}
+=
+\sqrt a\,S_D.
+\]</div><div class="formula">\[
+\boxed{
+\sigma_{r,D,N+1}
+=
+\frac1{\sqrt a}
+\sigma_{r,W,N}^{\rm exit}.
+}
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li>无候选符号解释。</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-NO-EMITTANCE-GROWTH-002</span>：witness 从注入到出口的归一化发射度保持不变（approximation；explicit-text）</li><li><span class="status">COND-A-POSITIVE-003</span>：a &gt; 0（domain；implicit-required）</li><li><span class="status">COND-TWISS-REMATCH-REQUIRED-001</span>：进入下一极前需要重新匹配 Twiss 参数，不能只改变束斑半径（physical；explicit-text）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-EXIT-MATCHING-001</span>：exit-to-next-stage-rematching；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060</li></ul>
+
+</article>
+
+
+<article id="CARD-CSET-DRIVER-FULL-CHAIN-MANUAL-003-LB-CHARGE-SCALING-001">
+<h3>LB-CHARGE-SCALING-001：待人工确认</h3>
+<p><strong>原文片段</strong></p>
+<div class="source-excerpt">\[
+S_{z,D}=k_{p,N}\sigma_{z,D,N},
+\qquad
+S_{z,W}=k_{p,N}\sigma_{z,W,N},
+\]
+</div><div class="source-excerpt">\[
+S_{r,W,N}^2
+=
+\frac{S_D^2}{a}
+\sqrt{\frac{\gamma_{D,N+1}}{\gamma_i}},
+\]
+</div><div class="source-excerpt">\[
+\boxed{
+\frac{\nu_{W,N}}{\nu_{D,N}}
+=
+\frac{S_{z,D}}{S_{z,W}}
+\sqrt{
+\frac{\gamma_i}{\gamma_{D,N+1}}
+}.
+}
+\]
+</div>
+<p><strong>涉及公式</strong></p>
+<div class="formula">\[
+S_{z,D}=k_{p,N}\sigma_{z,D,N},
+\qquad
+S_{z,W}=k_{p,N}\sigma_{z,W,N},
+\]</div><div class="formula">\[
+\nu_D=\frac{n_{b,D}}{n_{p,N}},
+\qquad
+\nu_W=\frac{n_{b,W}}{n_{p,N}}.
+\]</div><div class="formula">\[
+Q\propto
+\frac{\nu S_r^2S_z}{k_p}.
+\]</div><div class="formula">\[
+\frac{Q_{W,N}}{Q_{D,N}}
+=
+\frac{
+\nu_{W,N}S_{r,W,N}^2S_{z,W}
+}{
+\nu_{D,N}S_D^2S_{z,D}
+}.
+\]</div><div class="formula">\[
+\frac{Q_{W,N}}{Q_{D,N}}=\frac1a.
+\]</div><div class="formula">\[
+\boxed{
+\frac{
+\nu_{W,N}S_{r,W,N}^2S_{z,W}
+}{
+\nu_{D,N}S_D^2S_{z,D}
+}
+=
+\frac1a.
+}
+\]</div><div class="formula">\[
+S_{r,W,N}^2
+=
+\frac{S_D^2}{a}
+\sqrt{\frac{\gamma_{D,N+1}}{\gamma_i}},
+\]</div><div class="formula">\[
+\boxed{
+\frac{\nu_{W,N}}{\nu_{D,N}}
+=
+\frac{S_{z,D}}{S_{z,W}}
+\sqrt{
+\frac{\gamma_i}{\gamma_{D,N+1}}
+}.
+}
+\]</div><div class="formula">\[
+S_{z,W}=S_{z,D},
+\]</div><div class="formula">\[
+\boxed{
+\frac{\nu_{W,N}}{\nu_{D,N}}
+=
+\sqrt{
+\frac{\gamma_i}{\gamma_{D,N+1}}
+}.
+}
+\]</div>
+<p><strong>符号解释</strong></p>
+<ul><li>无候选符号解释。</li></ul>
+<p><strong>待审核条件</strong></p>
+<ul><li><span class="status">COND-CHARGE-SCALING-MODEL-001</span>：采用 Q 与 nu S_r^2 S_z / k_p 成正比的电荷缩放模型，比例常数在 driver 与 witness 间相同（model；explicit-text）</li><li><span class="status">COND-LONGITUDINAL-SIMILARITY-001</span>：S_z,W = S_z,D（model；explicit-text）</li><li><span class="status">COND-A-POSITIVE-004</span>：a &gt; 0（domain；implicit-required）</li></ul>
+<p><strong>待审核命题</strong></p>
+<ul><li><span class="status">PROP-CHARGE-SCALING-001</span>：charge-ratio-scaling；前提公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069；结论公式 EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068, EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070</li></ul>
+
+</article>
+
+<h3>尚未进入形式化审核的公式</h3>
+<ul><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0000</span>（第 3 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0001</span>（第 7 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0002</span>（第 11 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0005</span>（第 34 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0006</span>（第 38 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009</span>（第 58 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0012</span>（第 79 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0013</span>（第 83 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0014</span>（第 89 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017</span>（第 111 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018</span>（第 111 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0020</span>（第 119 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0022</span>（第 144 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023</span>（第 152 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027</span>（第 189 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030</span>（第 217 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031</span>（第 217 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032</span>（第 217 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0034</span>（第 227 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0039</span>（第 281 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0040</span>（第 281 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0041</span>（第 283 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0042</span>（第 293 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0043</span>（第 305 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0045</span>（第 326 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0047</span>（第 346 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0049</span>（第 364 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0050</span>（第 370 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0051</span>（第 372 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0053</span>（第 384 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0059</span>（第 438 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0071</span>（第 561 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0072</span>（第 575 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0073</span>（第 576 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0074</span>（第 580 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0075</span>（第 584 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0076</span>（第 586 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0077</span>（第 603 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0078</span>（第 620 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0079</span>（第 628 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0080</span>（第 636 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0081</span>（第 642 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0082</span>（第 648 行）：尚未建立人工确认的条件和命题。</li><li><span class="status">EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0083</span>（第 658 行）：尚未建立人工确认的条件和命题。</li></ul>
+
+
+<h2>Status summary</h2>
+<table><thead><tr><th>Object</th><th>Fidelity</th><th>Mathematical</th><th>Physical</th><th>Reasons</th></tr></thead><tbody>
+<tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0000"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0000</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0001"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0001</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0002"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0002</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0005"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0005</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0006"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0006</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0012"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0012</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0013"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0013</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0014"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0014</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0020"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0020</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0022"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0022</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0034"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0034</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0039"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0039</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0040"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0040</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0041"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0041</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0042"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0042</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0043"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0043</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0045"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0045</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0047"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0047</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0049"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0049</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0050"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0050</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0051"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0051</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0053"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0053</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0059"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0059</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0071"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0071</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0072"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0072</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0073"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0073</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0074"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0074</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0075"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0075</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0076"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0076</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0077"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0077</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0078"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0078</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0079"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0079</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0080"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0080</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0081"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0081</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0082"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0082</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr><tr id="status-EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0083"><td>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0083</td><td class="status">verified</td><td class="status">unverified</td><td class="status">unverified</td><td><span class="blocked">STATUS_NO_PROOF: no complete mathematical proof evidence is available</span><br></td></tr>
+</tbody></table>
+
+<h2>Registered formulas</h2>
+<article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0000"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0000 (line 3)</h3><div class="formula">\[
+\boxed{S_{r,D,N}\equiv k_{p,N}\sigma_{r,D,N}}
+\]</div><small>SHA-256: b0f6219620e598092feba0cf4aa17d6bfe039c5316181076c015157833443ba1 | offsets: [50, 101)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0001"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0001 (line 7)</h3><div class="formula">\(S_D\)</div><small>SHA-256: 88737151703fffe332109eae5397ec4489fb84ade96f01b69981cf4c63bd72ee | offsets: [111, 118)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0002"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0002 (line 11)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [137, 142)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0003 (line 22)</h3><div class="formula">\[
+a=\frac{\mathrm{TR}}{\eta},
+\]</div><small>SHA-256: f6d6d2b3a5ff8055f2a0cd6077c671e5339d60b3a75244c2166de56ab35e38e5 | offsets: [248, 281)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0004 (line 28)</h3><div class="formula">\[
+k_{p,N}=k_{p,0}a^N.
+\]</div><small>SHA-256: 60f3b2581830f57585441625bfd3c296c4577d40d1dc216561ab9b899e0bf955 | offsets: [286, 311)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0005"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0005 (line 34)</h3><div class="formula">\[
+\gamma_{i,W,N}=\gamma_i.
+\]</div><small>SHA-256: bfaf6c4f3816ee426003e72a1253dea5f64488bb7cdde04e2edbbf68defd3f1d | offsets: [334, 364)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0006"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0006 (line 38)</h3><div class="formula">\(N+1\)</div><small>SHA-256: f8a6c46a5e2b61de75e38edb095ba6146d2819a454d53e102d78a407fe4156dd | offsets: [368, 375)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0007 (line 40)</h3><div class="formula">\[
+\gamma_{D,N+1}
+=
+\gamma_i+
+\mathrm{TR}^{N}\Delta\gamma_{W,0},
+\]</div><small>SHA-256: 51b3fa205b6efd8e82dc376a95db866538308caffc06b0ef8fa8fa448ef60fb0 | offsets: [391, 458)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0008 (line 51)</h3><div class="formula">\[
+\sigma_r^2
+=
+\frac{\sqrt2\,\epsilon_n}
+{k_p\sqrt{\gamma}},
+\]</div><small>SHA-256: 9ca07b8f9f682b5c73a2ad081dabaf2ebf88ddf0ad6936f9527b7121df10a0d4 | offsets: [495, 559)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0009 (line 58)</h3><div class="formula">\(\epsilon_n\)</div><small>SHA-256: 5658eebd340b15afcdc4d5db6bfbaa52c2e477fc6305439b7ee2000fdc314e6a | offsets: [564, 578)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0010 (line 62)</h3><div class="formula">\[
+S_r=k_p\sigma_r,
+\]</div><small>SHA-256: edfab958bb66d650112bf3dff52948206d7271efeaee45e20cb36582980f39dc | offsets: [593, 615)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0011 (line 68)</h3><div class="formula">\[
+\boxed{
+S_r^2
+=
+\sqrt2\,
+\frac{k_p\epsilon_n}{\sqrt{\gamma}}.
+}
+\]</div><small>SHA-256: e25d83d0ef7e40e0384632daed1eee9af3a86019ff8117d68bb68970e0ea78e7 | offsets: [620, 689)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0012"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0012 (line 79)</h3><div class="formula">\(S_r\)</div><small>SHA-256: 98116e3b571772628ef75761cb50876dd965fbcd201436dc68dd093e5e5a0d30 | offsets: [713, 720)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0013"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0013 (line 83)</h3><div class="formula">\[
+\boxed{
+S_{r,D,N}=S_D.
+}
+\]</div><small>SHA-256: 8b9976a5e3e71a5482bce7c00134da6890497682bbe65c8905a36fb705625edf | offsets: [743, 773)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0014"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0014 (line 89)</h3><div class="formula">\(N+1\)</div><small>SHA-256: f8a6c46a5e2b61de75e38edb095ba6146d2819a454d53e102d78a407fe4156dd | offsets: [779, 786)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0015 (line 91)</h3><div class="formula">\[
+S_D^2
+=
+\sqrt2\,
+\frac{k_{p,N+1}\epsilon_{n,D,N+1}}
+{\sqrt{\gamma_{D,N+1}}}.
+\]</div><small>SHA-256: 15cc969ac5d8e494c494f60c1a4ea58033c3f2a4b7bbbf9954ca1cb9d8867177 | offsets: [807, 889)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0016 (line 101)</h3><div class="formula">\[
+\boxed{
+\epsilon_{n,D,N+1}^{\rm req}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}
+{k_{p,N+1}}.
+}
+\]</div><small>SHA-256: 3488969548a4a7e7987520586160384e26637f581400133b7fd7bf0e1d343967 | offsets: [895, 1004)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0017 (line 111)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [1009, 1014)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0018 (line 111)</h3><div class="formula">\(N+1\)</div><small>SHA-256: f8a6c46a5e2b61de75e38edb095ba6146d2819a454d53e102d78a407fe4156dd | offsets: [1032, 1039)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0019 (line 113)</h3><div class="formula">\[
+\epsilon_{n,W,N}
+=
+\epsilon_{n,D,N+1}.
+\]</div><small>SHA-256: 6f8599dd1f5bc10a10586b557dc2dcbccabb427983cfee8d3f68509bc82a50df | offsets: [1070, 1114)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0020"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0020 (line 119)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [1120, 1125)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0021 (line 121)</h3><div class="formula">\[
+\boxed{
+\epsilon_{n,W,N}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{
+\sqrt{
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+}
+}{
+k_{p,0}a^{N+1}
+}.
+}
+\]</div><small>SHA-256: 57099d4f64daa9b29eae2f58e59fc73c0d7dcb70abd6378b072eb25f69e9d45a | offsets: [1144, 1279)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0022"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0022 (line 144)</h3><div class="formula">\[
+\gamma_{D,N+1}
+=
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+\]</div><small>SHA-256: 9c4c602946f181ba2ae58be719f5e3d9f0b18b83a3f626bab87e24c2d468a89d | offsets: [1328, 1393)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0023 (line 152)</h3><div class="formula">\[
+\boxed{
+\epsilon_{n,W,N}
+=
+\frac{S_D^2}{\sqrt2\,k_{p,0}}
+\frac{
+\sqrt{
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+}
+}{
+a^{N+1}
+}.
+}
+\]</div><small>SHA-256: 8e3a5482a59c4aec6717c0af29141dba35b1dd170179c4593736e0935358b300 | offsets: [1400, 1537)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0024 (line 169)</h3><div class="formula">\[
+\mathrm{TR}^{N}\Delta\gamma_{W,0}\gg\gamma_i
+\]</div><small>SHA-256: 43fe1c9200365beb3ac58009d6ac85bfe6ddb644f3b6fdea4fb0cc414b7ed386 | offsets: [1547, 1597)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0025 (line 175)</h3><div class="formula">\[
+\gamma_{D,N+1}
+\simeq
+\mathrm{TR}^{N}\Delta\gamma_{W,0},
+\]</div><small>SHA-256: 9756185fc8646fb7d5a4f1eb84d023a91a12b6870c48b1f0c26b531f7adb4484 | offsets: [1603, 1665)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0026 (line 183)</h3><div class="formula">\[
+\epsilon_{n,W,N}
+\propto
+\frac{\mathrm{TR}^{N/2}}{a^{N+1}}.
+\]</div><small>SHA-256: 0065028999fb5cd269feae2840622d11034f6abb8163858828baa81ef201a251 | offsets: [1671, 1736)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0027 (line 189)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [1742, 1747)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0028 (line 191)</h3><div class="formula">\[
+\boxed{
+\epsilon_{n,W,N}
+\propto
+\left(
+\frac{\sqrt{\mathrm{TR}}}{a}
+\right)^N
+=
+\left(
+\frac{\eta}{\sqrt{\mathrm{TR}}}
+\right)^N.
+}
+\]</div><small>SHA-256: 0f68efd1a8509e449ff35d8ef773d62875fc2f14f685d66ce496d5ab214ed9e2 | offsets: [1756, 1894)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0029 (line 207)</h3><div class="formula">\[
+\eta&lt;\sqrt{\mathrm{TR}},
+\]</div><small>SHA-256: fec15baa8db8ebf8637ae42c1c7257d76616369a49f63b8d66ef9e60d7d98262 | offsets: [1902, 1932)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0030 (line 217)</h3><div class="formula">\(\gamma_i\)</div><small>SHA-256: 274e36720370495f9a56e952cd2e9108f0203f7896ef6cab0c3997bb2606b1e1 | offsets: [2006, 2018)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0031 (line 217)</h3><div class="formula">\(\epsilon_{n,W,N}\)</div><small>SHA-256: 5f64c10e67f43447a62670a4dcd098f78a2b9c351a2280f15dcec4679fbbfa1c | offsets: [2032, 2052)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0032 (line 217)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [2059, 2064)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0033 (line 219)</h3><div class="formula">\[
+S_{r,W,N}^2
+=
+\sqrt2\,
+\frac{k_{p,N}\epsilon_{n,W,N}}
+{\sqrt{\gamma_i}}.
+\]</div><small>SHA-256: 03b4852f34b82b552898168331d4dce3dc160824c3d217f257e61a01351162ff | offsets: [2082, 2160)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0034"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0034 (line 227)</h3><div class="formula">\(\epsilon_{n,W,N}\)</div><small>SHA-256: 5f64c10e67f43447a62670a4dcd098f78a2b9c351a2280f15dcec4679fbbfa1c | offsets: [2165, 2185)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0035 (line 229)</h3><div class="formula">\[
+\begin{aligned}
+S_{r,W,N}^2
+&amp;=
+\sqrt2
+\frac{k_{p,N}}{\sqrt{\gamma_i}}
+\left[
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}
+{k_{p,N+1}}
+\right]\\
+&amp;=
+S_D^2
+\frac{k_{p,N}}{k_{p,N+1}}
+\sqrt{
+\frac{\gamma_{D,N+1}}{\gamma_i}
+}.
+\end{aligned}
+\]</div><small>SHA-256: 3f65faadf3822d308098070f6681075751745d052f6bfaa0c4353d25f5b50406 | offsets: [2188, 2433)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0036 (line 251)</h3><div class="formula">\[
+k_{p,N+1}=ak_{p,N},
+\]</div><small>SHA-256: cc1dd4da36e2317f5d47cb19335597aea2b5fe6439b1ecb4bdb1aff40e683185 | offsets: [2439, 2464)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0037 (line 257)</h3><div class="formula">\[
+\boxed{
+S_{r,W,N}^2
+=
+\frac{S_D^2}{a}
+\sqrt{
+\frac{\gamma_{D,N+1}}{\gamma_i}
+}
+}
+\]</div><small>SHA-256: 5d9d41a216d5968d7fbfecef476e673d239db0e7cf79828b15ed286a51948b48 | offsets: [2470, 2556)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0038 (line 270)</h3><div class="formula">\[
+\boxed{
+S_{r,W,N}
+=
+\frac{S_D}{\sqrt a}
+\left(
+\frac{\gamma_{D,N+1}}{\gamma_i}
+\right)^{1/4}.
+}
+\]</div><small>SHA-256: 5691fe5e775d2412396c4e3f15d7121de814ca4228169b7727e6c0f514896c9f | offsets: [2561, 2662)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0039"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0039 (line 281)</h3><div class="formula">\(\gamma_{D,N+1}\)</div><small>SHA-256: bcc908ec76e9c7ac57a4933c6d00332cbb32dd76dd1f6594936c36f31d5e43b5 | offsets: [2667, 2685)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0040"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0040 (line 281)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [2688, 2693)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0041"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0041 (line 283)</h3><div class="formula">\[
+\boxed{
+S_{r,W,N}\text{ 会逐级增大。}
+}
+\]</div><small>SHA-256: 9347734e619e2f9f7ff13468fbd45a977424749a78ceea9ff9bfa93b79d8b1b4 | offsets: [2701, 2740)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0042"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0042 (line 293)</h3><div class="formula">\[
+\boxed{
+\text{driver 的 }S_r\text{ 可以保持恒定，但 witness 的 }S_r\text{ 必须逐级变化。}
+}
+\]</div><small>SHA-256: c5f77e68ee994c6d22df1b2e8aac3646dc7fb375b09fe835e4f06ae062c27189 | offsets: [2776, 2856)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0043"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0043 (line 305)</h3><div class="formula">\[
+\sigma_{r,W,N}
+=
+\frac{S_{r,W,N}}{k_{p,N}}.
+\]</div><small>SHA-256: 9d7ec1bf6a7a6d5d8260795fc31ef867db1944a71fe3dcebffc0900285bdf13a | offsets: [2901, 2950)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0044 (line 313)</h3><div class="formula">\[
+\boxed{
+\sigma_{r,W,N}
+=
+\frac{S_D}{\sqrt a\,k_{p,N}}
+\left(
+\frac{\gamma_{D,N+1}}{\gamma_i}
+\right)^{1/4}.
+}
+\]</div><small>SHA-256: 37e735c117609e92027e54867028b8bcc42d71d316f2aa90fd09e05e62b85386 | offsets: [2959, 3074)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0045"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0045 (line 326)</h3><div class="formula">\[
+k_{p,N}=k_{p,0}a^N,
+\]</div><small>SHA-256: a6e27bf4e54666499419d0b71788fb3106e18743fc4bb4772a821f78e9f4ed3d | offsets: [3080, 3105)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0046 (line 332)</h3><div class="formula">\[
+\boxed{
+\sigma_{r,W,N}
+=
+\frac{S_D}{\sqrt a\,k_{p,0}}
+a^{-N}
+\left(
+\frac{\gamma_{D,N+1}}{\gamma_i}
+\right)^{1/4}.
+}
+\]</div><small>SHA-256: e8c8f579ee7e1180a2cf73f0500405f18c793953267b72ed4519f1def6b073f2 | offsets: [3111, 3233)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0047"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0047 (line 346)</h3><div class="formula">\[
+\gamma_{D,N+1}\propto\mathrm{TR}^{N},
+\]</div><small>SHA-256: f024b9c9d3d4b63dce60951be209714319a26d7e6a88827ec86731a2c012cb32 | offsets: [3244, 3287)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0048 (line 352)</h3><div class="formula">\[
+\boxed{
+\sigma_{r,W,N}
+\propto
+a^{-N}\mathrm{TR}^{N/4}
+=
+\left(
+\frac{\mathrm{TR}^{1/4}}{a}
+\right)^N.
+}
+\]</div><small>SHA-256: 52b11a368c72c9efc16a62a14d18692e5167051287089bec16a323de56cbc197 | offsets: [3293, 3403)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0049"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0049 (line 364)</h3><div class="formula">\(k_p^{-1}\)</div><small>SHA-256: f2bbdbffda5e35c48f1b885566d21dbb167ff4cf5025a9ef35a13aadfbdd72fc | offsets: [3444, 3456)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0050"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0050 (line 370)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [3504, 3509)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0051"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0051 (line 372)</h3><div class="formula">\[
+\gamma_{D,N+1}.
+\]</div><small>SHA-256: aca53a2fe0bb2bd41d9030f50d0412f08bdf659b33f1c017beb63830d0ba27e6 | offsets: [3527, 3548)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0052 (line 378)</h3><div class="formula">\[
+\epsilon_{n,W,N}
+=
+\epsilon_{n,D,N+1}.
+\]</div><small>SHA-256: 6f8599dd1f5bc10a10586b557dc2dcbccabb427983cfee8d3f68509bc82a50df | offsets: [3562, 3606)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0053"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0053 (line 384)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [3611, 3616)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0054 (line 386)</h3><div class="formula">\[
+S_{r,W,N}^{\rm exit\,2}
+=
+\sqrt2
+\frac{k_{p,N}\epsilon_{n,W,N}}
+{\sqrt{\gamma_{D,N+1}}}.
+\]</div><small>SHA-256: a012480e7d5493861b81397a5e9ec682197782dc9f057a96a5ac023f2d4952d6 | offsets: [3644, 3738)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0055 (line 396)</h3><div class="formula">\[
+\begin{aligned}
+S_{r,W,N}^{\rm exit\,2}
+&amp;=
+\sqrt2
+\frac{k_{p,N}}{\sqrt{\gamma_{D,N+1}}}
+\frac{S_D^2}{\sqrt2}
+\frac{\sqrt{\gamma_{D,N+1}}}{k_{p,N+1}}\\
+&amp;=
+S_D^2
+\frac{k_{p,N}}{k_{p,N+1}}\\
+&amp;=
+\frac{S_D^2}{a}.
+\end{aligned}
+\]</div><small>SHA-256: 0520e4477159eb48df774ea4348212fe16dd0cf47be29e208cf7ac8397a7fd28 | offsets: [3750, 3977)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0056 (line 414)</h3><div class="formula">\[
+\boxed{
+S_{r,W,N}^{\rm exit}
+=
+\frac{S_D}{\sqrt a}.
+}
+\]</div><small>SHA-256: 2cc3e233625bd00e482b16d0d1186ced8bdf084540e0d5f249fd740e495d6d2e | offsets: [3983, 4042)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0057 (line 424)</h3><div class="formula">\[
+k_{p,N+1}=ak_{p,N}.
+\]</div><small>SHA-256: 3e213173a535e5fe818c5859df5f1b7c8b7c6b0baf74987f709e26d2c876b275 | offsets: [4057, 4082)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0058 (line 430)</h3><div class="formula">\[
+k_{p,N+1}\sigma_{r,W,N}^{\rm exit}
+=
+aS_{r,W,N}^{\rm exit}
+=
+\sqrt a\,S_D.
+\]</div><small>SHA-256: 24ac31bf66578817abeba2cafe2f338e92eff1ab848db3c81ed2e5e5623f8c40 | offsets: [4105, 4185)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0059"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0059 (line 438)</h3><div class="formula">\(S_D\)</div><small>SHA-256: 88737151703fffe332109eae5397ec4489fb84ade96f01b69981cf4c63bd72ee | offsets: [4193, 4200)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0060 (line 440)</h3><div class="formula">\[
+\boxed{
+\sigma_{r,D,N+1}
+=
+\frac1{\sqrt a}
+\sigma_{r,W,N}^{\rm exit}.
+}
+\]</div><small>SHA-256: 87e8a6ccde528fb10e4b6cda2bf23594740a5f443a8a1a91149ce3f63e407069 | offsets: [4224, 4301)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0061 (line 464)</h3><div class="formula">\[
+S_{z,D}=k_{p,N}\sigma_{z,D,N},
+\qquad
+S_{z,W}=k_{p,N}\sigma_{z,W,N},
+\]</div><small>SHA-256: 854153335e2f93fefa895cafea1546a5a6051c2e336641542130655795ebc8bb | offsets: [4499, 4573)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0062 (line 472)</h3><div class="formula">\[
+\nu_D=\frac{n_{b,D}}{n_{p,N}},
+\qquad
+\nu_W=\frac{n_{b,W}}{n_{p,N}}.
+\]</div><small>SHA-256: e226ad868563ed53e4a900d292d68c5a8addd177efb6a1d40726496a5c55211f | offsets: [4585, 4659)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0063 (line 480)</h3><div class="formula">\[
+Q\propto
+\frac{\nu S_r^2S_z}{k_p}.
+\]</div><small>SHA-256: dc4a39da41aeae3bfd50071d5abad35aeaa6781cd3eb8d6f6c062f7a78bdf67f | offsets: [4667, 4707)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0064 (line 487)</h3><div class="formula">\[
+\frac{Q_{W,N}}{Q_{D,N}}
+=
+\frac{
+\nu_{W,N}S_{r,W,N}^2S_{z,W}
+}{
+\nu_{D,N}S_D^2S_{z,D}
+}.
+\]</div><small>SHA-256: 2a933288363ffee047e45a30dc0f602d25b9deada649b502b431e0353d795bb6 | offsets: [4713, 4807)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0065 (line 499)</h3><div class="formula">\[
+\frac{Q_{W,N}}{Q_{D,N}}=\frac1a.
+\]</div><small>SHA-256: 80365220b8c5fff7fef9b680bd6db0b5d6838a8b347990b6123be82d564fc6e7 | offsets: [4818, 4856)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0066 (line 505)</h3><div class="formula">\[
+\boxed{
+\frac{
+\nu_{W,N}S_{r,W,N}^2S_{z,W}
+}{
+\nu_{D,N}S_D^2S_{z,D}
+}
+=
+\frac1a.
+}
+\]</div><small>SHA-256: 3e3aec30cab6b4b13e1cf0b13ad95b692622c8e03e3915b99f8d8948bd8626d2 | offsets: [4862, 4950)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0067 (line 519)</h3><div class="formula">\[
+S_{r,W,N}^2
+=
+\frac{S_D^2}{a}
+\sqrt{\frac{\gamma_{D,N+1}}{\gamma_i}},
+\]</div><small>SHA-256: e3336670f3a6be1115e33be434e311a0b5521a177e4519ec8e65ce2c697248e3 | offsets: [4956, 5031)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0068 (line 528)</h3><div class="formula">\[
+\boxed{
+\frac{\nu_{W,N}}{\nu_{D,N}}
+=
+\frac{S_{z,D}}{S_{z,W}}
+\sqrt{
+\frac{\gamma_i}{\gamma_{D,N+1}}
+}.
+}
+\]</div><small>SHA-256: ecfb857263a28d1bc2102a1f1fec5a5b3c9b3d05f036cf0a5effe6b814b8b508 | offsets: [5042, 5153)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0069 (line 541)</h3><div class="formula">\[
+S_{z,W}=S_{z,D},
+\]</div><small>SHA-256: 6555280f5ebac9f00c25f29663fdb31954aaf7c614af69cb649204ac9cb950b0 | offsets: [5162, 5184)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0070 (line 547)</h3><div class="formula">\[
+\boxed{
+\frac{\nu_{W,N}}{\nu_{D,N}}
+=
+\sqrt{
+\frac{\gamma_i}{\gamma_{D,N+1}}
+}.
+}
+\]</div><small>SHA-256: 2ed34810505e0ffbc168032b51fcce7c1e75c3d5a34c5561b4d20a15c2cfb522 | offsets: [5189, 5276)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0071"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0071 (line 561)</h3><div class="formula">\[
+\text{电荷比}
++\text{witness 横向尺寸}
++\text{纵向自相似}.
+\]</div><small>SHA-256: 0bedc0d29f0fa2fa472d8e3e9f4faa8514efe34eb61bfd0d9c562daa4b0a3190 | offsets: [5341, 5393)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0072"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0072 (line 575)</h3><div class="formula">\(S_{r,D}=k_p\sigma_{r,D}\)</div><small>SHA-256: 78192db3e0a186c4fe6d9cb877894900778affb485884449451c93ec4bade4a6 | offsets: [5482, 5509)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0073"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0073 (line 576)</h3><div class="formula">\(S_r\)</div><small>SHA-256: 98116e3b571772628ef75761cb50876dd965fbcd201436dc68dd093e5e5a0d30 | offsets: [5525, 5532)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0074"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0074 (line 580)</h3><div class="formula">\[
+\boxed{\text{可以让 driver 的 }S_r\text{ 保持恒定。}}
+\]</div><small>SHA-256: 0be430b5c962da51690e1928ef15bdc17a218c974b149b4832bfe13c360906b6 | offsets: [5549, 5599)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0075"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0075 (line 584)</h3><div class="formula">\(N\)</div><small>SHA-256: 446cbae6a14bf99fbcb9affc24a7e7a03c4b7d8aa812f8f8aad0a822e240e8a9 | offsets: [5603, 5608)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0076"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0076 (line 586)</h3><div class="formula">\[
+\boxed{
+\epsilon_{n,W,N}
+=
+\frac{S_D^2}{\sqrt2}
+\frac{
+\sqrt{
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+}
+}{
+k_{p,0}a^{N+1}
+}.
+}
+\]</div><small>SHA-256: 57099d4f64daa9b29eae2f58e59fc73c0d7dcb70abd6378b072eb25f69e9d45a | offsets: [5633, 5768)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0077"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0077 (line 603)</h3><div class="formula">\[
+\boxed{
+S_{r,W,N}
+=
+\frac{S_D}{\sqrt a}
+\left[
+\frac{
+\gamma_i+\mathrm{TR}^{N}\Delta\gamma_{W,0}
+}{
+\gamma_i
+}
+\right]^{1/4}.
+}
+\]</div><small>SHA-256: 1f71263a69192b151e62f781e65c92b5d07558d1b12e0a4b45f6aac7cc3e0100 | offsets: [5783, 5916)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0078"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0078 (line 620)</h3><div class="formula">\[
+\boxed{
+S_{r,D,N}=S_D=\text{常数},
+}
+\]</div><small>SHA-256: fd6b761cf264af842219809c61484bf92f2876ddf69ba10ab82f44f7e76c54a2 | offsets: [5923, 5963)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0079"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0079 (line 628)</h3><div class="formula">\[
+\boxed{
+S_{r,W,N}\text{ 随级数增大而增大。}
+}
+\]</div><small>SHA-256: 99bf541ae45f9898d19ab7c95f36a7239c71d991fbf5a28d5ec4307beb923afe | offsets: [5968, 6010)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0080"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0080 (line 636)</h3><div class="formula">\[
+\boxed{
+Q_{W,N}=\frac{\eta}{\mathrm{TR}}Q_{D,N},
+}
+\]</div><small>SHA-256: 71bf8f5fcbd156634ebc41d1fdcca2bb45e434ad92e3017dfc6750eb3079c381 | offsets: [6021, 6077)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0081"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0081 (line 642)</h3><div class="formula">\[
+\boxed{
+Q_{D,N+1}=Q_{W,N},
+}
+\]</div><small>SHA-256: 8b112a4ff1c4cd6ef83d35432e73dd11fa92396b9902f682b4a700cb26df1030 | offsets: [6079, 6113)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0082"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0082 (line 648)</h3><div class="formula">\[
+\boxed{
+\epsilon_{n,D,N+1}
+=
+\epsilon_{n,W,N},
+}
+\]</div><small>SHA-256: e603a15a80e3c7d21090368f84ce4ff36ec941c171023736e20763248069a370 | offsets: [6115, 6169)</small></article><article id="EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0083"><h3>EQ-DOC-9243a26fd7e18a600d4884f4d0dc65b1332a56346c0af72cc1742e6f7390c3d2-0083 (line 658)</h3><div class="formula">\[
+\boxed{
+\sigma_{r,D,N+1}
+=
+\frac1{\sqrt a}
+\sigma_{r,W,N}^{\rm exit}.
+}
+\]</div><small>SHA-256: 87e8a6ccde528fb10e4b6cda2bf23594740a5f443a8a1a91149ce3f63e407069 | offsets: [6182, 6259)</small></article>
+
+<h2>Conditions</h2>
+<p>No registered conditions.</p>
+
+<h2>Derivations and dependencies</h2>
+<p>No derivations.</p>
+
+
+<h2>Mathematical and dimensional evidence</h2>
+<p>Full mathematical evidence is not included in this report view.</p>
+<p>No dimensional evidence recorded.</p>
+
+<h2>AI candidates</h2>
+<p>No AI candidates.</p>
+
+<h2>Human decisions</h2>
+<p>No human decisions.</p>
+
+<h2>Open issues</h2>
+<p>No recorded open issue IDs.</p>
+</body></html>

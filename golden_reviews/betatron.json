@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "7ef3a4e6267c92b98509d0afb21219d11af6da1526f992ef21a027f1574b70f1",
+  "coverage": ["proved", "disproved", "incomplete"],
+  "human_declarations": {
+    "symbols": ["gamma", "K", "rho", "omega_beta"],
+    "domains": ["gamma > 0", "K >= 0", "rho > 0"],
+    "units": ["energy", "length", "frequency"],
+    "conditions": ["betatron approximation applies", "parameter range is finite"],
+    "dependency_graph": "human-confirmed radiation upper-bound chain",
+    "major_conclusions": ["the upper bound is conditional on the declared approximation"]
+  },
+  "decisions": [
+    {"id": "betatron-proved", "status": "proved", "human_confirmed": true},
+    {"id": "betatron-disproved", "status": "disproved", "human_confirmed": true},
+    {"id": "betatron-incomplete", "status": "incomplete", "human_confirmed": true}
+  ]
+}
